@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 # DF ovvero DataFrame ovvero tipo una Table dei Database
-df = pd.read_csv("./dataset/combined.csv")
+df = pd.read_csv("./combined.csv")
 df_clean = df.copy()
 
 # %% 1. COPIA DEL DATAFRAME E PULIZIA DEL TESTO
