@@ -7,3 +7,7 @@ Dove trovare il dataset: il link google drive sottostante porta ad una cartella 
 https://drive.google.com/drive/folders/18EFQ8RWv83NjK_JF63NbNn4jxN8rXz_T?usp=sharing
 
 Come far funzionare il notebook: scaricare il dataset combined.csv dal link soprastante e posizionarlo nella stessa posizione del resto dei file, se si preferisce posizionarlo altrove è sempre possibile modificare la path nel file "normalizza_readable.py".
+
+Link alla presentazione
+
+https://unimi2013-my.sharepoint.com/:p:/r/personal/gabriele_gigliotti1_studenti_unimi_it/_layouts/15/Doc.aspx?sourcedoc=%7Bf3d1b546-9f1d-4097-8c9d-a95af3192ae5%7D&action=default
